@@ -1,0 +1,12 @@
+a. introduce the user to the game, instructions on how to play the game
+b. In a loop
+    b.i.    ask the user to chose a move that is not already taken
+    b.ii.   the computer randomly choses a move that is not already ocupied
+    b.iii.  a check is made to know if anyone has won
+                if so they are congragulated and asked if they would like to play again?
+                if yes the program starts all over but without the introductory message
+            another check is made to see if all the positions are ocupied or not
+                if so then the game is a tie, nobody won
+                the player is asked if they would like to play again
+            otherwise
+                continue    
